@@ -1,13 +1,13 @@
 {% set name = "biobuddy" %}
-{% set version = "0.3.2" %}
+{% set version = "0.3.3" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 101268d73298fb5cc05219c7c8bbdb86c741b53d03ce5a294b5d0b37e73a477d
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: fde2ee29a3614ef8ad19003db7dfd89dd538f09f43bd1687ff0d438baf59335d
 
 build:
   noarch: python
